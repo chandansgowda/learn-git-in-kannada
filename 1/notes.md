@@ -52,7 +52,23 @@ All of them are built on top of Git, they just add their own interface, collabor
 - It's the exact skill that separates "I know how to code" from "I can work with other developers on a real project"
 - Every video after this one builds on it, all the way to your first real open source contribution
 
-### **7. Key Takeaways**
+### **8. Advantages and Disadvantages of Git**
+
+#### **Advantages**
+
+- **Tracks changes:** Git keeps a history of your changes, so you can see what changed and restore an earlier version when needed.
+- **Supports teamwork:** Multiple people can work on separate branches and combine their changes later.
+- **Works offline:** Most Git operations, including commits and viewing history, work without an internet connection.
+- **Makes experimentation safer:** You can try ideas on a branch without changing the main line of work.
+
+#### **Disadvantages**
+
+- **Takes time to learn:** Git's commands and concepts, such as branches, staging, and commits, can be confusing at first.
+- **Merge conflicts need attention:** Git cannot always decide how to combine changes made to the same part of a file; a person must resolve those conflicts.
+- **Not ideal for large binary files:** Files such as videos and design assets can make a repository large and are difficult to compare line by line.
+- **Doesn't replace backups:** Local commits are stored on your computer. Push your work to a remote repository and keep appropriate backups to protect against device loss.
+
+### **9. Key Takeaways**
 
 1. Version control exists because working without it leads to chaos, overwritten work, and lost progress
 2. Git tracks every change to your project as a snapshot you can always return to
