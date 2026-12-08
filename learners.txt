@@ -1,7 +1,9 @@
 
 Enter your name in a new line and raise a PR.
 
-PRUTHVI RAO P
+
+Preetham M
+Pruthvi Rao P
 Kshathriya
 Mr.Shetty
 Charan R
@@ -239,3 +241,6 @@ Manasa
 Adarsh Naik
 Srivatsa P S
 Nagaraj Pujari
+Thukaram
+Shravya Shetty
+Deepa K.R 
