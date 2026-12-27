@@ -8,6 +8,8 @@ Think of commits as checkpoints in a game. If something breaks later, you always
 
 ### **2. Checking What's Changed: git status**
 
+
+
 Before doing anything else, always check what state your project is in:
 
 ```
