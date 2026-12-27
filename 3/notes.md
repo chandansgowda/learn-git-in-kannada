@@ -7,15 +7,8 @@ A commit is a snapshot of your project at a specific point in time. Every time y
 Think of commits as checkpoints in a game. If something breaks later, you always have a checkpoint to go back to.
 
 ### **2. Checking What's Changed: git status**
-<<<<<<< HEAD
-=======
-ok boss
-<<<<<<< HEAD
 
->>>>>>> b50116f9e4608000c88d59d4b49296c4017b6804
-=======
-what happend
->>>>>>> e6d6cd4d84938f1c5b8070219ba876149b03ae17
+
 
 Before doing anything else, always check what state your project is in:
 
