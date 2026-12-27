@@ -10,8 +10,12 @@ Think of commits as checkpoints in a game. If something breaks later, you always
 <<<<<<< HEAD
 =======
 ok boss
+<<<<<<< HEAD
 
 >>>>>>> b50116f9e4608000c88d59d4b49296c4017b6804
+=======
+what happend
+>>>>>>> e6d6cd4d84938f1c5b8070219ba876149b03ae17
 
 Before doing anything else, always check what state your project is in:
 
