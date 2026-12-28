@@ -61,7 +61,6 @@ All of them are built on top of Git, they just add their own interface, collabor
 5. GitHub, GitLab, Bitbucket, and Azure DevOps are all platforms built on top of Git, not replacements for it, and we'll be using GitHub throughout this series
 
 ---
-
 ### **Homework**
 
 1. **Think of a time** your files or project got mixed up, overwritten, or lost without any version control. Write down what happened and how it could've been avoided.
