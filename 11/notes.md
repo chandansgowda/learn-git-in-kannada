@@ -105,6 +105,6 @@ Each worktree is its own folder, so anything that isn't tracked by Git is not sh
 
 Watch the following video from my channel:
 
-- [Watch Part 11 on YouTube](#)
+- [Watch Part 11 on YouTube](https://youtu.be/U7D_SSSC2pY)
 
 Make sure to subscribe to the channel for more tutorials and updates!

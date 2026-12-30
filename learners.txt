@@ -1,7 +1,7 @@
 
 Enter your name in a new line and raise a PR.
 
-kumar 
+Kumar
 Kedar G Dhage 
 Preetham M
 Kshathriya
@@ -90,7 +90,6 @@ Chandana Jagadish
 Prakruthi
 
 Biradar Sudharani
-
 Naveen Gowda
 Arun K P
 UMESH KUMAR JB

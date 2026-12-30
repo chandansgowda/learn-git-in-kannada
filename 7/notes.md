@@ -63,6 +63,6 @@ Most open source projects default to **squash and merge**, especially for contri
 
 Watch the following video from my channel:
 
-- [Watch Part 7 on YouTube](#)
+- [Watch Part 7 on YouTube](https://youtu.be/JiLivmWY8_o)
 
 Make sure to subscribe to the channel for more tutorials and updates!

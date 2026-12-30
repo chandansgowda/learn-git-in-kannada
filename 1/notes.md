@@ -72,6 +72,6 @@ All of them are built on top of Git, they just add their own interface, collabor
 
 Watch the following video from my channel:
 
-- [Watch Part 1 on YouTube](#)
+- [Watch Part 1 on YouTube](https://youtu.be/cXP6xrAZm64)
 
 Make sure to subscribe to the channel for more tutorials and updates!

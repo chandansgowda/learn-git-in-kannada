@@ -72,6 +72,6 @@ git config --global user.email "you@example.com"
 
 Watch the following video from my channel:
 
-- [Watch Part 2 on YouTube](#)
+- [Watch Part 2 on YouTube](https://youtu.be/uH-LmsmMUNc)
 
 Make sure to subscribe to the channel for more tutorials and updates!

@@ -72,6 +72,6 @@ This is useful when you have one specific fix sitting on a branch you don't want
 
 Watch the following video from my channel:
 
-- [Watch Part 10 on YouTube](#)
+- [Watch Part 10 on YouTube](https://youtu.be/9S8iM0tpeIA)
 
 Make sure to subscribe to the channel for more tutorials and updates!
