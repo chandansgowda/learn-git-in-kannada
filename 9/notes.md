@@ -90,6 +90,6 @@ Each entry is labeled by index, `stash@{0}`, `stash@{1}`, and so on, most recent
 
 Watch the following video from my channel:
 
-- [Watch Part 9 on YouTube](#)
+- [Watch Part 9 on YouTube](https://youtu.be/D4CTWjGQUk4)
 
 Make sure to subscribe to the channel for more tutorials and updates!

@@ -62,6 +62,6 @@ With the **GitHub Pull Requests** extension installed, you can do everything fro
 
 Watch the following video from my channel:
 
-- [Watch Part 8 on YouTube](#)
+- [Watch Part 8 on YouTube](https://youtu.be/pbvNL0GTjOE)
 
 Make sure to subscribe to the channel for more tutorials and updates!

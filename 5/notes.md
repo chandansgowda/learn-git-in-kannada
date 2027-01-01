@@ -104,6 +104,6 @@ This matters the moment you're not the only one touching a repository, or if you
 
 Watch the following video from my channel:
 
-- [Watch Part 5 on YouTube](#) <!-- add video link once published -->
+- [Watch Part 5 on YouTube](https://youtu.be/fHW6h7KmDvA) <!-- add video link once published -->
 
 Make sure to subscribe to the channel for more tutorials and updates!

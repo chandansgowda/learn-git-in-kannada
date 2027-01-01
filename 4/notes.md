@@ -97,6 +97,6 @@ Merge conflicts feel scary the first time they happen for real, usually mid-proj
 
 Watch the following video from my channel:
 
-- [Watch Part 4 on YouTube](#)
+- [Watch Part 4 on YouTube](https://youtu.be/J1ym2828DRI)
 
 Make sure to subscribe to the channel for more tutorials and updates!

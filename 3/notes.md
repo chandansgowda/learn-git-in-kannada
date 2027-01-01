@@ -97,6 +97,6 @@ This is the loop you'll repeat constantly, in every project, for the rest of you
 
 Watch the following video from my channel:
 
-- [Watch Part 3 on YouTube](#)
+- [Watch Part 3 on YouTube](https://youtu.be/JdZFGY8in3s)
 
 Make sure to subscribe to the channel for more tutorials and updates!
